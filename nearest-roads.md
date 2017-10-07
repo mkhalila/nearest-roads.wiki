@@ -1,4 +1,3 @@
-## Nearest Roads
 This is a standard Node module which uses [query-overpass](https://www.npmjs.com/package/query-overpass) to retrieve a list of the nearest roads from OpenStreetMaps, given:
 1. latitude
 2. longitude
